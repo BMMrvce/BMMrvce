@@ -1,22 +1,20 @@
 <h1 align="center">Hi 👋, I'm B M Madhuchandra</h1>
-<h3 align="center">Full-Stack Developer | React • Node.js • PostgreSQL | Building Scalable Web Apps</h3>
+<h3 align="center">Full-Stack Developer | React • Node.js • PostgreSQL | Building Scalable Web Applications</h3>
 
 <p align="center">
-  <a href="https://github.com/YOUR-USERNAME">
-    <img src="https://komarev.com/ghpvc/?username=YOUR-USERNAME&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=BMMrvce&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
 </p>
 
 ---
 
 ## 🚀 About Me
 
-- 💻 Full-Stack Developer building production-ready web applications  
-- ⚡ Strong in React.js, Node.js, REST APIs, and scalable backend systems  
-- 📊 Experience building IoT dashboards & AI-integrated platforms  
+- 💻 Full-Stack Developer building scalable, production-ready web applications  
+- ⚡ Strong in React.js, Node.js, REST APIs & backend architecture  
+- 📊 Built IoT dashboards & AI-integrated platforms  
 - 📦 Integrated transactional email systems using **Brevo** & **SendGrid**  
-- 🐳 Worked with Docker & CI/CD pipelines for deployment  
-- 🎯 Targeting Full-Stack / Software Engineer Intern roles  
+- 🐳 Experience with Docker & CI/CD pipelines  
+- 🎯 Open to Full-Stack Developer & Software Engineer Intern roles  
 
 ---
 
@@ -50,34 +48,48 @@
 
 ## 🏗 Featured Projects
 
-### 🚰 HydroGuard – Smart IoT Monitoring Platform
-- Built real-time telemetry dashboards  
-- Designed REST APIs for device metrics  
-- Implemented role-based authentication  
+### 🚰 HydroGuard – Smart IoT Monitoring Platform  
+🔗 https://github.com/BMMrvce/npa-V1  
+
+- Real-time telemetry dashboards  
+- REST API architecture for device metrics  
+- Role-based authentication system  
 - PostgreSQL schema optimized for analytics  
 
-### 🛡 Patchnova – AI-Driven Patch Management
-- Integrated AI APIs for risk prioritization  
-- Built dynamic analytics dashboards  
-- Secure authentication & cloud deployment  
+---
 
-### 🌿 Shinelavish Retreat
-- Built responsive client-facing website  
+### 🛡 PatchNova – AI-Driven Patch Management  
+🔗 https://github.com/BMMrvce/PatchNova  
+
+- Integrated AI APIs for intelligent risk prioritization  
+- Built analytics dashboards with real-time updates  
+- Secure cloud deployment & authentication  
+
+---
+
+### 🌿 Shinelavish Retreat  
+🔗 https://github.com/BMMrvce/resory2  
+
+- Responsive client-facing website  
 - Integrated **Brevo** for automated email workflows  
-- Implemented booking & inquiry management  
+- Booking & inquiry management system  
 
-### 🎨 7Coorbow
-- Developed full-stack web platform  
-- Integrated **SendGrid** for transactional emails  
-- Deployed using CI/CD pipelines  
+---
+
+### 🎨 7ColorBow (Rainbow Retreat Redesign)  
+🔗 https://github.com/BMMrvce/rainbow-retreat-redesign-03226c6c  
+
+- Full-stack web platform redesign  
+- Integrated **SendGrid** for transactional email notifications  
+- CI/CD-based deployment pipeline  
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight" height="180em"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight" height="180em"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=BMMrvce&show_icons=true&theme=tokyonight" height="180em"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BMMrvce&layout=compact&theme=tokyonight" height="180em"/>
 </p>
 
 ---
@@ -85,17 +97,16 @@
 ## 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR-USERNAME&theme=tokyonight&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=BMMrvce&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: [Add LinkedIn Link]
+- 💼 LinkedIn: (Add your link)
 - 📧 Email: bmmadhuchandra@gmail.com
-- 🌐 Portfolio: (Add if available)
 
 ---
 
-⭐ *Open to Full-Stack Developer & Software Engineer Intern Opportunities*
+⭐ Open to Full-Stack Developer & Software Engineer Intern Opportunities
