@@ -104,7 +104,7 @@
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: (Add your link)
+- 💼 LinkedIn: https://www.linkedin.com/in/bmmadhuchandra/
 - 📧 Email: bmmadhuchandra@gmail.com
 
 ---
